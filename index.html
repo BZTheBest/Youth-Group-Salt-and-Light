@@ -8,7 +8,7 @@
       content="Salt N Light is the youth ministry of Trinity Grace Church in Highland Park. Join us Fridays from 7:30 to 9:30 p.m."
     />
     <meta name="theme-color" content="#9d2235" />
-    <title>Salt N Light Youth Ministry | Trinity Grace Church</title>
+    <title>Trinity Grace Church</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -277,11 +277,6 @@
         padding: 26px 28px;
       }
 
-      .contact-card h2 {
-        margin-bottom: 18px;
-        font-size: 24px;
-      }
-
       .contact-details {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -332,6 +327,55 @@
       .social-links a:hover {
         background: var(--church-red);
         color: #fff;
+      }
+
+      .future-card {
+        grid-column: 1 / -1;
+        padding: 26px 28px;
+      }
+
+      .future-card h2,
+      .contact-card h2 {
+        margin-bottom: 12px;
+        font-size: 24px;
+      }
+
+      .future-card p {
+        margin-bottom: 9px;
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.7;
+      }
+
+      .future-card a {
+        color: var(--church-red);
+        font-size: 12px;
+        font-weight: 600;
+        text-underline-offset: 3px;
+      }
+
+      .pastor-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .pastor-entry {
+        padding: 17px;
+        border-left: 3px solid var(--church-red);
+        background: var(--cream);
+      }
+
+      .pastor-entry h3 {
+        margin: 0 0 7px;
+        font-size: 14px;
+      }
+
+      .pastor-entry p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 12px;
+        line-height: 1.6;
       }
 
       .photo-gallery {
@@ -570,6 +614,10 @@
           grid-template-columns: 1fr;
         }
 
+        .pastor-grid {
+          grid-template-columns: 1fr;
+        }
+
         .verse-card {
           min-height: 185px;
           grid-column: auto;
@@ -639,6 +687,9 @@
           <nav class="site-nav" aria-label="Page navigation">
             <a href="#highland-park">Highland Park</a>
             <a href="#long-grove">Long Grove</a>
+            <a href="#events">Events</a>
+            <a href="#sermon-studies">Sermons &amp; Quotes</a>
+            <a href="#pastors">Pastors</a>
             <a href="#contact">Contact</a>
             <a href="https://www.instagram.com/tgc.saltnlight/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
           </nav>
@@ -707,6 +758,40 @@
           <div class="location-links">
             <a href="https://trinity-grace.org/youth-group-long-grove/" target="_blank" rel="noopener noreferrer">Long Grove youth page ↗</a>
             <a href="https://trinity-grace.org/trinity-grace-north-west-youth-semon/" target="_blank" rel="noopener noreferrer">Sunday sermon archive ↗</a>
+          </div>
+        </section>
+
+        <section class="card future-card" id="events" aria-labelledby="events-title">
+          <p class="card-label">Coming soon</p>
+          <h2 id="events-title">Events</h2>
+          <p>Upcoming event dates, details, and registration information will be added here.</p>
+          <p>
+            For current announcements, visit the
+            <a href="https://trinity-grace.org/youth-group-highland-park/" target="_blank" rel="noopener noreferrer">Highland Park youth page</a>
+            or the
+            <a href="https://trinity-grace.org/youth-group-long-grove/" target="_blank" rel="noopener noreferrer">Long Grove youth page</a>.
+          </p>
+        </section>
+
+        <section class="card future-card" id="sermon-studies" aria-labelledby="sermon-studies-title">
+          <p class="card-label">Study resources</p>
+          <h2 id="sermon-studies-title">Sermon Studies &amp; Quotes</h2>
+          <p>Sermon study notes, discussion questions, and selected quotes will be added here.</p>
+          <a href="https://trinity-grace.org/trinity-grace-north-west-youth-semon/" target="_blank" rel="noopener noreferrer">Browse the Sunday sermon archive ↗</a>
+        </section>
+
+        <section class="card future-card" id="pastors" aria-labelledby="pastors-title">
+          <p class="card-label">Leadership</p>
+          <h2 id="pastors-title">Pastors &amp; Ministry Leaders</h2>
+          <div class="pastor-grid">
+            <article class="pastor-entry">
+              <h3>Highland Park</h3>
+              <p><strong>Youth Pastor:</strong> Currently vacant.</p>
+            </article>
+            <article class="pastor-entry">
+              <h3>Long Grove</h3>
+              <p>Pastor and ministry leader information will be added when available.</p>
+            </article>
           </div>
         </section>
 
